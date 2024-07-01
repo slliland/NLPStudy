@@ -1,4 +1,5 @@
 # -*- 本脚本用于训练英文自动文本摘要模型 Created by Songyujian 2023.8.1-*-
+import utils.session
 import numpy as np
 import pandas as pd
 import re
